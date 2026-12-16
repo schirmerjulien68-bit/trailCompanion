@@ -1,0 +1,214 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    list-style: none;
+    outline-style: none;
+}
+
+li, p {
+    font-size: 15px;
+    text-decoration: none;
+    color: inherit;
+    list-style: none;
+    outline-style: none;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 25px;
+    color: orange;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 10px 10px 15px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: darkgreen;
+    max-width: 100%;
+}
+
+.logo {
+    width: 150px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+nav li:hover {
+    color: orange;
+}
+
+.dashboard {
+    background-image: url(../img/bg1.png);
+    background-size: cover;
+    background-position: center;
+    color: black;
+}
+
+.icon-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+.icon {
+    padding: 20px;
+    background-color: rgb(255, 255, 255, 0.6);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    background-color: rgb(255, 255, 255, 1);
+}
+
+#icon-data {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.activities {
+    background-image: url(../img/bg2.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.activity-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgba(255, 255, 255, 0.598);
+    width: 100%;
+    padding: 15px;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.btn {
+    font-size: 15px;
+    padding: 5px;
+    border: solid 2px black;
+    font-weight: bold;
+    background-color: rgb(255, 255, 255, 0.6);
+}
+
+.btn:hover {
+    background-color: black;
+    color: white;
+    border: solid 2px white;
+    cursor: pointer;
+}
+
+.btn:active {
+    background-color: black;
+    color: white;
+    border: solid 2px white; 
+}
+
+.activity {
+    width: 100%;
+    padding: 5px;
+    border: 2px solid green;
+}
+
+.activity-name {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.activity-data {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+.new-activity {
+    background-image: url(../img/bg3.png);
+    background-position: center;
+    background-size: cover;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+
+input, select {
+    margin-bottom: 10px;
+    height: 30px;
+}
+
+form .btn {
+    background-color: white;
+}
+
+footer {
+    background-color: darkgreen;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+
+footer a {
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: orange;
+}

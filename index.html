@@ -5,7 +5,130 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trail Companion</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
   </head>
   <body>
+    <header>
+      <img class="logo" src="img/trailComp-logo.png">
+      <nav class="menu-nav" id="menu-nav">
+        <ul>
+          <li><a href="#dashboard">DASHBOARD</a></li>
+          <li><a href="#activities">ACTIVITIES</a></li>
+          <li><a href="#new-activity">NEW ACTIVITY</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="dashboard" id="dashboard">
+        <div class="container">
+          <h2>DASHBOARD</h2>
+          <div class="icon-container">
+            <div class="icon">
+              <h3>Weekly Distance</h3>
+              <p><span id="icon-data">66 km</span></p>
+            </div>
+            <div class="icon">
+              <h3>Number of Activities</h3>
+              <p><span id="icon-data">8</span></p>
+            </div>
+            <div class="icon">
+              <h3>Elevation Gain</h3>
+              <p><span id="icon-data">+650 m</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="activities" id="activities">
+        <div class="container">
+          <h2>ACTIVITIES</h2>
+          <div class="activity-container">
+            <div class="btn-container">
+              <button class="btn">Easy</button>
+              <button class="btn">Intermediate</button>
+              <button class="btn">Hard</button>
+            </div>
+            <div class="activity">
+              <p class="activity-name">Trail 14/12/26</p>
+              <div class="activity-data">
+                <p class="activity-distance">25km</p>
+                <p class="activity-elevation">+650m</p>
+                <p class="activity-duration">1h34min</p>
+                <p class="activity-difficulty">Intermediate</p>
+              </div>
+            </div>
+            <div class="activity">
+              <p class="activity-name">Trail 14/12/26</p>
+              <div class="activity-data">
+                <p class="activity-distance">25km</p>
+                <p class="activity-elevation">+650m</p>
+                <p class="activity-duration">1h34min</p>
+                <p class="activity-difficulty">Intermediate</p>
+              </div>
+            </div>
+            <div class="activity">
+              <p class="activity-name">Trail 14/12/26</p>
+              <div class="activity-data">
+                <p class="activity-distance">25km</p>
+                <p class="activity-elevation">+650m</p>
+                <p class="activity-duration">1h34min</p>
+                <p class="activity-difficulty">Intermediate</p>
+              </div>
+            </div>
+            <div class="activity">
+              <p class="activity-name">Trail 14/12/26</p>
+              <div class="activity-data">
+                <p class="activity-distance">25km</p>
+                <p class="activity-elevation">+650m</p>
+                <p class="activity-duration">1h34min</p>
+                <p class="activity-difficulty">Intermediate</p>
+              </div>
+            </div>
+            <div class="activity">
+              <p class="activity-name">Trail 14/12/26</p>
+              <div class="activity-data">
+                <p class="activity-distance">25km</p>
+                <p class="activity-elevation">+650m</p>
+                <p class="activity-duration">1h34min</p>
+                <p class="activity-difficulty">Intermediate</p>
+              </div>
+            </div>
+            <button class="btn">Add New Activity</button>
+          </div>
+        </div>
+      </section>
+      <section class="new-activity" id="new-activity">
+        <div class="container">
+          <h2>NEW ACTIVITY</h2>
+          <form>
+            <label for="name">Name</label>
+            <input id="name" placeholder="Name of the activity" type="text">
+
+            <label for="distance">Distance</label>
+            <input id="distance" placeholder="Distance of the activity" type="text">
+
+            <label for="profil">Profil</label>
+            <input id="profil" placeholder="Profil of the activity" type="text">
+
+            <label for="duration">Duration</label>
+            <input id="duration" placeholder="Duration of the activity" type="text">
+
+            <label for="difficulty">Difficulty</label>
+            <select id="difficulty" name="difficulty">
+              <option value="">-- Select a Difficutly</option>
+              <option value="easy">Easy</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="hard">Hard</option>
+            </select>
+
+            <button type="submit" class="btn">Add</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <img class="logo" src="img/trailComp-logo.png">
+      <p><a href="#dashboard">Back to the top</a></p>
+      <p>Copyright 2026.</p>
+    </footer>
   </body>
 </html>

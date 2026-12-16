@@ -1,0 +1,53 @@
+@media (min-width: 780px) {
+    li, p {
+        font-size: 25px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 35px;
+        color: orange;
+    }
+
+    h3 {
+        font-size: 30px;
+    }
+
+    .container {
+        max-width: 80%;
+        margin: 0 auto;
+        padding: 30px;
+    }
+
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 15px;
+    }
+
+    .logo {
+        width: 250px;
+    }
+
+    nav ul {
+        margin-right: 30px;
+    }
+
+    nav li {
+        font-size: 25px;
+        margin-right: 20px;
+    }
+
+    footer {
+    background-color: darkgreen;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-right: 50px;
+    }
+}
