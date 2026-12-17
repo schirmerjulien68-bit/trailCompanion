@@ -6,6 +6,7 @@
     <title>Trail Companion</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <header>
@@ -25,15 +26,15 @@
           <div class="icon-container">
             <div class="icon">
               <h3>Weekly Distance</h3>
-              <p><span id="icon-data">66 km</span></p>
+              <p><span class="icon-data" id="weekly-distance">66 km</span></p>
             </div>
             <div class="icon">
               <h3>Number of Activities</h3>
-              <p><span id="icon-data">8</span></p>
+              <p><span class="icon-data" id="activity-count">8</span></p>
             </div>
             <div class="icon">
               <h3>Elevation Gain</h3>
-              <p><span id="icon-data">+650 m</span></p>
+              <p><span class="icon-data" id="elevation-gain">+650 m</span></p>
             </div>
           </div>
         </div>
@@ -43,11 +44,21 @@
           <h2>ACTIVITIES</h2>
           <div class="activity-container">
             <div class="btn-container">
-              <button class="btn">Easy</button>
-              <button class="btn">Intermediate</button>
-              <button class="btn">Hard</button>
+              <button class="btn" data-filter="easy">Easy</button>
+              <button class="btn" data-filter="intermediate">Intermediate</button>
+              <button class="btn" data-filter="hard">Hard</button>
+              <button class="btn" data-filter="all">All</button>
             </div>
-            <div class="activity">
+            <div class="activity" data-difficulty="easy">
+              <p class="activity-name">Trail 14/12/26</p>
+              <div class="activity-data">
+                <p class="activity-distance">25km</p>
+                <p class="activity-elevation">+650m</p>
+                <p class="activity-duration">1h34min</p>
+                <p class="activity-difficulty">easy</p>
+              </div>
+            </div>
+            <div class="activity" data-difficulty="intermediate">
               <p class="activity-name">Trail 14/12/26</p>
               <div class="activity-data">
                 <p class="activity-distance">25km</p>
@@ -56,7 +67,16 @@
                 <p class="activity-difficulty">Intermediate</p>
               </div>
             </div>
-            <div class="activity">
+            <div class="activity" data-difficulty="hard">
+              <p class="activity-name">Trail 14/12/26</p>
+              <div class="activity-data">
+                <p class="activity-distance">25km</p>
+                <p class="activity-elevation">+650m</p>
+                <p class="activity-duration">1h34min</p>
+                <p class="activity-difficulty">hard</p>
+              </div>
+            </div>
+            <div class="activity" data-difficulty="intermediate">
               <p class="activity-name">Trail 14/12/26</p>
               <div class="activity-data">
                 <p class="activity-distance">25km</p>
@@ -65,31 +85,13 @@
                 <p class="activity-difficulty">Intermediate</p>
               </div>
             </div>
-            <div class="activity">
+            <div class="activity" data-difficulty="easy">
               <p class="activity-name">Trail 14/12/26</p>
               <div class="activity-data">
                 <p class="activity-distance">25km</p>
                 <p class="activity-elevation">+650m</p>
                 <p class="activity-duration">1h34min</p>
-                <p class="activity-difficulty">Intermediate</p>
-              </div>
-            </div>
-            <div class="activity">
-              <p class="activity-name">Trail 14/12/26</p>
-              <div class="activity-data">
-                <p class="activity-distance">25km</p>
-                <p class="activity-elevation">+650m</p>
-                <p class="activity-duration">1h34min</p>
-                <p class="activity-difficulty">Intermediate</p>
-              </div>
-            </div>
-            <div class="activity">
-              <p class="activity-name">Trail 14/12/26</p>
-              <div class="activity-data">
-                <p class="activity-distance">25km</p>
-                <p class="activity-elevation">+650m</p>
-                <p class="activity-duration">1h34min</p>
-                <p class="activity-difficulty">Intermediate</p>
+                <p class="activity-difficulty">easy</p>
               </div>
             </div>
             <button class="btn">Add New Activity</button>
@@ -104,17 +106,17 @@
             <input id="name" placeholder="Name of the activity" type="text">
 
             <label for="distance">Distance</label>
-            <input id="distance" placeholder="Distance of the activity" type="text">
+            <input id="distance" placeholder="Distance of the activity" type="number" step="0.1" required>
 
-            <label for="profil">Profil</label>
-            <input id="profil" placeholder="Profil of the activity" type="text">
+            <label for="elevation">Elevation</label>
+            <input id="elevation" placeholder="Elevation of the activity" type="number" required>
 
             <label for="duration">Duration</label>
-            <input id="duration" placeholder="Duration of the activity" type="text">
+            <input id="duration" placeholder="Duration of the activity in minutes" type="number" step="0.1" required>
 
             <label for="difficulty">Difficulty</label>
-            <select id="difficulty" name="difficulty">
-              <option value="">-- Select a Difficutly</option>
+            <select id="difficulty" name="difficulty" required>
+              <option value="" disabled selected>-- Select a Difficutly</option>
               <option value="easy">Easy</option>
               <option value="intermediate">Intermediate</option>
               <option value="hard">Hard</option>
